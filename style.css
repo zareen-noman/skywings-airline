@@ -1,0 +1,597 @@
+
+/* =====================================
+   SIGNUP PAGE CSS
+===================================== */
+
+.signup-page {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("airplane.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.signup-page .signup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: rgba(6, 41, 63, 0.65);
+        border: 3px solid rgba(225, 151, 55, 0.3);
+
+
+}
+
+.signup-page .logo {
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.signup-page nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+.signup-page nav a:hover {
+    color: #8b9698;
+}
+
+.signup-page .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 50px;
+}
+
+.signup-page .login-box {
+    width: 430px;
+    /* height: 700px; */
+    max-width: 100%;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    background: rgba(117, 97, 77, 0.72);
+    border: 3px solid rgba(3, 25, 57, 0.3);
+    border-radius: 18px;
+}
+
+.signup-page .plane {
+    font-size: 30px;
+    color: #e9bc93;
+}
+
+.signup-page .login-box h1 {
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+.signup-page .login-box p {
+    color: #ffffff;
+}
+
+.signup-page .login-box .welcome {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.signup-page .login-box form input[type="email"],
+.signup-page .login-box form input[type="password"] {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 2px solid #ac904a;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.95);
+    font-size: 14px;
+}
+
+.signup-page .options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0;
+    font-size: 12px;
+}
+
+.signup-page .options label {
+    color: rgb(255, 255, 255);
+}
+
+.signup-page .options a,
+.signup-page .signup a {
+    color: hsl(195, 100%, 73%);
+    text-decoration: none;
+}
+
+.signup-page .login-box button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 7px;
+    background: #1491c2;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.signup-page .login-box button:hover {
+    background: #087eaf;
+}
+
+.signup-page .or {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    color: white;
+}
+
+.signup-page .or span {
+    flex: 1;
+    height: 1px;
+    background: #b8ccde;
+}
+
+.signup-page .social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.signup-page .social img {
+    width: 30px;
+    height: 30px;
+}
+
+.signup-page .signup {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   ABOUT US PAGE CSS
+===================================== */
+
+
+/* ABOUT PAGE */
+
+/* =================================
+   ABOUT US PAGE
+================================= */
+
+.about-page {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    background-image: url("sky2.jpeg");    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #79acff;
+}
+
+/* NAVBAR */
+
+.about-page .about-navbar {
+    width: 92%;
+    margin: 18px auto;
+    padding: 15px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(3, 28, 77, 0.9);
+    border: 1px solid #9dc4fb;
+    border-radius: 40px;
+}
+
+.about-page .about-logo {
+    font-size: 25px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+}
+
+.about-page .about-navbar nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin-left: 22px;
+    padding: 10px 15px;
+    font-size: 16px;
+}
+.about-page .about-navbar nav a.active:hover{
+    background: #8bbff6;
+    color: #061b3c;
+    border-radius: 25px;
+}
+.about-page .about-navbar nav .signin-link {
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 25px;
+}
+
+/* MAIN SECTION */
+
+.about-page .about-main {
+    width: 87%;
+    margin: 75px auto 35px;
+
+    display: flex;
+     justify-content: space-between; 
+    align-items: center; 
+     gap: 35px; 
+}
+
+.about-page .about-left {
+    width: 53%;
+}
+
+.about-page .about-label {
+    color: #b7d3f3;
+    letter-spacing: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.about-page .about-label::before {
+    content: "";
+   display: inline-block; 
+    width: 60px;
+    height: 4px;
+    background: #9cccff;
+    margin-right: 15px;
+     vertical-align: middle; 
+}
+
+.about-page .about-left h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    font-style: italic;
+     margin: 10px; 
+}
+
+.about-page .about-left h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-style: italic;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.about-page .about-description {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #fffefe;
+    margin-bottom: 24px;
+}
+
+/* FEATURE CARDS */
+
+.about-page .about-features {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.about-page .feature-card {
+    width: 20%;
+    padding: 12px 5px;
+     text-align: center; 
+
+    background: rgba(63, 91, 136, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+}
+
+.about-page .feature-card h3 {
+    color: #8cbcf0;
+    font-size: 30px;
+    margin: 5px;
+}
+
+.about-page .feature-card p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 5px 0;
+}
+
+/* JOURNEY BUTTON */
+
+.about-page .journey-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 35px;
+
+    background: #82baff;
+    color: #061b3c;
+
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.about-page .journey-btn:hover {
+    background: white;
+}
+
+/* RIGHT IMAGE WIDTH HEIGHT */
+
+.about-page .about-right {
+    width: 47%;
+    position: relative;
+}
+
+.about-page .about-right img {
+    width: 100%;
+    height: 470px;
+    border: 3px solid #abd2ff;
+    border-radius: 35px;
+}
+
+/* TRUSTED BOX */
+
+.about-page .trusted-box {
+    position: absolute;
+    right: -10px;
+    bottom: 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 15px 20px;
+    background: rgba(59, 96, 148, 0.9);
+    border: 1px solid #b5d8ff;
+    border-radius: 20px;
+}
+/* LINEEEE HEIGHT WEIGHT */
+
+.about-page .trusted-box span {
+    font-size: 35px;
+    border-right: 2px solid rgb(247, 247, 247);
+    padding-right: 15px;
+}
+
+.about-page .trusted-box p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* STATISTICS */
+
+.about-page .about-stats {
+    width: 88%;
+    margin: 30px auto;
+    padding: 20px 10px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    background: rgba(29, 63, 116, 0.9);
+    border: 1px solid #6389bd;
+    border-radius: 28px;
+}
+
+.about-page .stat-item {
+    width: 25%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    border-right: 1px solid #7f97b7;
+}
+
+.about-page .stat-item:last-child {
+    border: none;
+}
+/* BLUE BAR ICONS WIDTH SIZE */
+.about-page .stat-item span {
+    color: #6991bc;
+    font-size: 38px;
+}
+/* BLUE BAR FONT SIZE */
+
+.about-page .stat-item h3 {
+    font-size: 25px;
+    margin: 5px;
+}
+
+.about-page .stat-item p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .about-page .about-navbar {
+        flex-direction: column;
+        gap: 15px;
+        border-radius: 20px;
+    }
+
+    .about-page .about-navbar nav {
+        text-align: center;
+    }
+
+    .about-page .about-navbar nav a {
+        display: inline-block;
+        margin: 5px;
+        padding: 7px;
+        font-size: 13px;
+    }
+
+    .about-page .about-main {
+        flex-direction: column;
+        margin-top: 35px;
+    }
+
+    .about-page .about-left,
+    .about-page .about-right {
+        width: 100%;
+    }
+
+    .about-page .about-left h1 {
+        font-size: 40px;
+    }
+
+    .about-page .about-left h2 {
+        font-size: 25px;
+    }
+
+    .about-page .about-description {
+        font-size: 15px;
+    }
+
+    .about-page .about-right img {
+        height: 300px;
+    }
+
+    .about-page .about-stats {
+        flex-wrap: wrap;
+    }
+
+    .about-page .stat-item {
+        width: 50%;
+        padding: 15px 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .about-page .about-logo {
+        font-size: 21px;
+    }
+
+    .about-page .about-features {
+        flex-wrap: wrap;
+    }
+
+    .about-page .feature-card {
+        width: 45%;
+    }
+
+    .about-page .about-left h1 {
+        font-size: 32px;
+    }
+
+    .about-page .about-right img {
+        height: 230px;
+    }
+
+    .about-page .trusted-box {
+        right: -5px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .about-page .trusted-box p {
+        font-size: 12px;
+    }
+
+    .about-page .stat-item {
+        gap: 8px;
+    }
+
+    .about-page .stat-item span {
+        font-size: 25px;
+    }
+
+    .about-page .stat-item h3 {
+        font-size: 18px;
+    }
+
+    .about-page .stat-item p {
+        font-size: 11px;
+    }
+}
+
+/* ______________________________________________________________________________________________DESTINATION */
+
+    /* Destination */
+    body{
+        background-color: #061b3c;
+    }
+    .destination-page .destination-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 10px;
+    }
+
+    .destination-page nav {
+        text-align: center;
+    }
+
+    .destination-page nav a {
+        display: inline-block;
+        margin: 5px 7px;
+        font-size: 14px;
+    }
+
+    .destination-page .destination-hero h1 {
+        font-size: 30px;
+    }
+
+    .destination-page .destination-banner {
+        width: 92%;
+    }
+
+    .destination-page .destination-banner img {
+        height: 200px;
+    }
+
+    .destination-page .destination-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .destination-page .destination-cards {
+        gap: 20px;
+    }
+
+
+@media screen and (max-width: 480px) {
+
+    .signup-page .options {
+        font-size: 11px;
+    }
+
+    .about-page .feature-card {
+        padding: 12px 8px;
+    }
+
+    .about-page .feature-card h5 {
+        font-size: 14px;
+    }
+
+    .about-page .about-image img {
+        height: 230px;
+    }
+
+    .destination-page .destination-banner img {
+        height: 160px;
+    }
+
+    .destination-page .destination-hero h1 {
+        font-size: 26px;
+    }
+}
